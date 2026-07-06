@@ -1,0 +1,140 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#eef0ff;
+}
+
+header{
+  width:90%;
+  margin:30px auto;
+  background:white;
+  padding:25px 40px;
+  border-radius:20px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:35px;
+  font-weight:bold;
+  color:#5b67ff;
+}
+
+nav a{
+  text-decoration:none;
+  color:#333;
+  margin:0 15px;
+  font-size:18px;
+}
+
+.giris{
+  background:#5b67ff;
+  color:white;
+  border:none;
+  padding:15px 30px;
+  border-radius:12px;
+  cursor:pointer;
+}
+
+.hero{
+  width:90%;
+  margin:80px auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:50px;
+}
+
+.sol{
+  width:50%;
+}
+
+.sol h1{
+  font-size:60px;
+  color:#5b67ff;
+  line-height:75px;
+}
+
+.sol p{
+  margin-top:30px;
+  font-size:22px;
+  color:#444;
+}
+
+.sol ul{
+  margin-top:30px;
+  list-style:none;
+}
+
+.sol li{
+  margin-bottom:18px;
+  font-size:20px;
+}
+
+.kayit{
+  width:420px;
+  background:white;
+  padding:40px;
+  border-radius:25px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.1);
+}
+
+.kayit h2{
+  text-align:center;
+  margin-bottom:30px;
+  color:#5b67ff;
+}
+
+.kayit input{
+  width:100%;
+  padding:16px;
+  margin-bottom:18px;
+  border:1px solid #ddd;
+  border-radius:12px;
+  font-size:16px;
+}
+
+.kayit button{
+  width:100%;
+  padding:16px;
+  border:none;
+  background:#5b67ff;
+  color:white;
+  border-radius:12px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.hesap{
+  margin-top:20px;
+  text-align:center;
+}
+
+.hesap a{
+  color:#5b67ff;
+  text-decoration:none;
+}
+
+footer{
+  margin-top:100px;
+  background:white;
+  padding:40px;
+  text-align:center;
+}
+
+footer h3{
+  color:#5b67ff;
+  margin-bottom:20px;
+}
+
+footer p{
+  margin:10px 0;
+  color:#444;
+}
